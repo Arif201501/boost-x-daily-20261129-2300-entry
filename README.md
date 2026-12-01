@@ -49,10 +49,10 @@ a failure — the program must exit 0 either way.
 2. **Each post's own text must carry make.fun (link or written out) or
    @makefunai, plus the play code `makefun-plume-ruby-sparrow`.**
    (A reply's "Replying to @makefunai" header added by X does not count.)
-3. **Like each @makefunai post that is answered, from the same account
-   (@AAstina16), before submitting** — and keep the like until the
-   results are out. An entry naming a post whose make.fun post was not
-   liked is refused.
+3. Liking the @makefunai posts answered is NOT required — RULES.txt
+   lists no such refusal reason (the gate checks the quote/reply link,
+   the post text, the window, one account, and distinct pool posts).
+   A like is optional only; never treat it as a submission requirement.
 4. Fill in `POSTS.json` with the 4 post URLs
    (`https://x.com/AAstina16/status/<id>`), re-run the validator, commit,
    then bundle the transcripts and submit before 11:00 WIB, 1 Dec 2026.
