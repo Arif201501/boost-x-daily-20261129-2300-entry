@@ -24,10 +24,9 @@ listed posts, read by make.fun via FxTwitter.
   is public, posted inside the window, own text carries make.fun or
   @makefunai plus a play code, quotes/replies a different pool post) are
   make.fun's own and are listed in the report as such.
-- `POSTS.json` — the list of our posts, `{"posts": [...]}`. Currently a
-  placeholder (`{"posts": []}`): the parent/coordinator fills it in once
-  the 4 quote posts are live on X, then this repo is re-committed and
-  re-submitted before the deadline.
+- `POSTS.json` — the list of our posts, `{"posts": [...]}`. Filled with
+  the 4 live quote posts from @AAstina16 (committed 1 Dec 2026 08:44 WIB);
+  the fill step is done and the repo is ready for submission.
 - `.makefun/owner.json` — claim file naming the payout wallet, so the
   GitHub repo is proven ours.
 
@@ -37,10 +36,10 @@ listed posts, read by make.fun via FxTwitter.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Expected right now (placeholder state): exit 0, `out/report.txt` says
-`posts: 0`, `valid (offline checks): no`, with the problem
-`POSTS.json names no posts`. That is the correct placeholder state, not
-a failure — the program must exit 0 either way.
+Expected right now (filled state): exit 0, `out/report.txt` says
+`posts: 4`, `valid (offline checks): yes`. The validator still exits 0
+when `POSTS.json` names no posts — that empty case is a valid state too,
+just not the state of this repo.
 
 ## Before submitting (for the parent/coordinator)
 
